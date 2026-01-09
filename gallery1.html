@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<head>
+    <meta charset="UTF-8">
+    <title>Gallery | My Personal Website</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+<nav class="top-nav">
+    <div class="logo">My Personal Website</div>
+    <ul>
+        <li><a href="index1.html">Home</a></li>
+        <li><a href="biodata1.html">Biodata</a></li>
+        <li><a href="experience1.html">Experience</a></li>
+        <li><a href="education1.html">Education</a></li>
+        <li><a href="family1.html">Family</a></li>
+        <li><a href="gallery1.html">Gallery</a></li>
+        <li><a href="contact1.html">Contact</a></li>
+
+    </ul>
+</nav>
+
+
+<section class="gallery-section">
+  <h2>Gallery</h2>
+  <div class="gallery-grid">
+    <img src="images/10.jpg" alt="Photo 1">
+    <img src="images/11.jpg" alt="Photo 2">
+    <img src="images/12.jpg" alt="Photo 3">
+    <img src="images/book.jpg" alt="Photo 4">
+    <img src="images/15.jpg" alt="Photo 5">
+    <img src="images/16.jpg" alt="Photo 6">
+      <img src="images/17.jpg" alt="Photo 7">
+    <img src="images/18.jpg" alt="Photo 8">
+    <img src="images/19.jpg" alt="Photo 9">
+    <img src="images/20.jpg" alt="Photo 10">
+    <img src="images/3.jpg" alt="Photo 11">
+    <img src="images/32.jpg" alt="Photo 12">
+      <img src="images/22.jpg" alt="Photo 13">
+    <img src="images/5.jpg" alt="Photo 14">
+    <img src="images/24.jpg" alt="Photo 15">
+      <img src="images/27.jpg" alt="Photo 16">
+    <img src="images/28.jpg" alt="Photo 17">
+    <img src="images/34.webp" alt="Photo 18">
+    <img src="images/30.jpg" alt="Photo 19">
+    <img src="images/6.jpg" alt="Photo 20">
+      <img src="images/book1.jpg"Photo 21">
+    <img src="images/33.jpg" alt="Photo 22">
+    <img src="images/7.jpg" alt="Photo 23">
+    <img src="images/8.jpg" alt="Photo 24">
+    <img src="images/9.jpg" alt="Photo 25">
+    <!-- Tambah gambar ikut suka -->
+  </div>
+</section>
+
+<section class="gallery-section">
+  <h2>VIDEO</h2>
+  <div class="gallery-grid">
+    <video controls> 
+        <source src="video/babycat_riding.mp4" type="video/mp4"> 
+        Your browser does not support the video tag. </video> 
+        <video controls> 
+            <source src="video/1.mp4" type="video/mp4"> 
+            Your browser does not support the video tag. </video> 
+        <video controls> 
+            <source src="video/babycat_riding.mp4" type="video/mp4"> 
+            Your browser does not support the video tag. </video> 
+  </div>
+  </section>
+
+<div class="back-to-top">
+<a href="#top">Back to Top</a>
+</div>
+
+<!-- Butang muzik bulat -->
+<a class="music-button" onclick="toggleMusic()">
+  <i id="musicIcon" class="fas fa-music"></i>
+</a>
+
+<audio id="myAudio" loop>
+  <source src="audio/어른 아이   SEVENTEEN.mp3" type="audio/mpeg">
+</audio>
+
+
+
+<footer>
+    <p>&copy;  2026 Puteri | Personal Website</p>
+</footer>
+
+<script>
+  function toggleMusic() {
+    const audio = document.getElementById("myAudio");
+    const icon = document.getElementById("musicIcon");
+
+    if (audio.paused) {
+      audio.play();
+      icon.classList.remove("fa-music");
+      icon.classList.add("fa-pause");
+    } else {
+      audio.pause();
+      icon.classList.remove("fa-pause");
+      icon.classList.add("fa-music");
+    }
+  }
+</script>
+
+</body>
+</html>

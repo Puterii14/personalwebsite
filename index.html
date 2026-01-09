@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<head>
+    <meta charset="UTF-8">
+    <title>Home | My Personal Website</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+<nav class="top-nav">
+    <div class="logo">My Personal Website</div>
+    <ul>
+        <li><a href="index1.html">Home</a></li>
+        <li><a href="biodata1.html">Biodata</a></li>
+        <li><a href="experience1.html">Experience</a></li>
+        <li><a href="education1.html">Education</a></li>
+        <li><a href="family1.html">Family</a></li>
+        <li><a href="gallery1.html">Gallery</a></li>
+        <li><a href="contact1.html">Contact</a></li>
+
+    </ul>
+</nav>
+
+
+
+<section class="image-text">
+    <h1>Hello, I'm Puteri.</h1>
+    <p>My Life. My Story | Welcome to my website!.</p>
+</section>
+
+<section class="content-box">
+    <h2 style="text-align: center;">WELCOME!</h2>
+    <p>
+        Welcome to my personal website. This website contains information about my background,
+        education, experience, family, and gallery. This website is developed for the purpose of an
+        academic assignment.
+    </p>
+</section>
+
+<section class="gallery-section">
+  
+  <div class="gallery-grid">
+    <img src="images/1.jpg" alt="Photo 1">
+    <img src="images/31.jpg" alt="Photo 2">
+    <img src="images/23.jpg" alt="Photo 3">
+    <img src="images/13.jpg" alt="Photo 4">
+    <img src="images/2.jpg" alt="Photo 4">
+   
+  </div>
+</section>
+
+
+<!-- Butang muzik bulat -->
+<a class="music-button" onclick="toggleMusic()">
+  <i id="musicIcon" class="fas fa-music"></i>
+</a>
+
+<audio id="myAudio" loop>
+  <source src="audio/어른 아이   SEVENTEEN.mp3" type="audio/mpeg">
+</audio>
+
+
+
+<footer>
+    <p>&copy;  2026 Puteri | Personal Website</p>
+</footer>
+
+<script>
+  function toggleMusic() {
+    const audio = document.getElementById("myAudio");
+    const icon = document.getElementById("musicIcon");
+
+    if (audio.paused) {
+      audio.play();
+      icon.classList.remove("fa-music");
+      icon.classList.add("fa-pause");
+    } else {
+      audio.pause();
+      icon.classList.remove("fa-pause");
+      icon.classList.add("fa-music");
+    }
+  }
+</script>
+
+</body>
+</html>>

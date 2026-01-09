@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<head>
+    <meta charset="UTF-8">
+    <title>Experience | My Personal Website</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+<nav class="top-nav">
+    <div class="logo">My Personal Website</div>
+    <ul>
+        <li><a href="index1.html">Home</a></li>
+        <li><a href="biodata1.html">Biodata</a></li>
+        <li><a href="experience1.html">Experience</a></li>
+        <li><a href="education1.html">Education</a></li>
+        <li><a href="family1.html">Family</a></li>
+        <li><a href="gallery1.html">Gallery</a></li>
+        <li><a href="contact1.html">Contact</a></li>
+    </ul>
+</nav>
+
+
+
+ <section class="content-box">
+            <h2>EXPERIENCE</h2>
+            <div class="box">
+             <strong>INTERNSHIP</strong>
+             <ul>
+             <li><p><strong>Name: </strong>Pejabat Daerah Dan Tanah Seremban</p></li>
+             <li><p><strong>Address: </strong>Seremban District Administration Complex, Persiaran S2 A2, Seremban 2, 70300 Seremban, Negeri Sembilan.</p></li>
+             <li><p><strong>Period: </strong> 28 July 2025 - 19 September 2025</p></li>
+             <li><p><strong>Department: </strong> Management Service Department</p></li>
+             <li><p><strong>Social Media:</strong> <a href="https://seremban.ns.gov.my/"><img src="images/Google" width="20px"></a>
+             <a href="https://www.facebook.com/Seremban2pdts/"><img src="images/facebook" width="20px"></a>
+             <a href="https://www.google.com/maps/place/Seremban+District+and+Land+Office/@2.6878617,101.9172468,17z/data=!3m1!4b1!4m6!3m5!1s0x31cde7bfc172f2eb:0x11fcaedf576bed07!8m2!3d2.6878617!4d101.9198217!16s%2Fg%2F1hc3xqny0?entry=ttu&g_ep=EgoyMDI2MDEwNi4wIKXMDSoKLDEwMDc5MjA3M0gBUAM%3D"><img src="images/google-maps.webp" width="20px"></a> 
+             <a href="https://mail.google.com/mail/?view=cm&fs=1&to=pentadbiranseremban@ns.gov.my"><img src="images/Gmail.png" width="20px"></a>
+             <a href="tel:06-603 2200"><img src="images/phone.png" width="20px"></a></p></li>
+            </ul>
+            </div>
+
+            <div class="box">
+            <strong>SHOPEE HUB AT HOME</strong>
+             <ul>
+             <li><p><strong>Period: </strong>3 months</p></li>
+             </ul>
+            </div>
+
+            <div class="box">
+            <strong>TUTORING</strong>
+             <ul>
+             <li><p><strong>Period: </strong>1 month</p></li>
+             </ul>
+            </div>
+
+            <div class="box">
+            <strong>BABYSITTER</strong>
+             <ul>
+             <li><p><strong>Period: </strong>1 month</p></li>
+             </ul>
+            </div>
+        </section>
+
+
+<div class="back-to-top">
+<a href="#top">Back to Top</a>
+</div>
+
+<!-- Butang muzik bulat -->
+<a class="music-button" onclick="toggleMusic()">
+  <i id="musicIcon" class="fas fa-music"></i>
+</a>
+
+<audio id="myAudio" loop>
+  <source src="audio/어른 아이   SEVENTEEN.mp3" type="audio/mpeg">
+</audio>
+
+
+
+<footer>
+    <p>&copy;  2026 Puteri | Personal Website</p>
+</footer>
+
+<script>
+  function toggleMusic() {
+    const audio = document.getElementById("myAudio");
+    const icon = document.getElementById("musicIcon");
+
+    if (audio.paused) {
+      audio.play();
+      icon.classList.remove("fa-music");
+      icon.classList.add("fa-pause");
+    } else {
+      audio.pause();
+      icon.classList.remove("fa-pause");
+      icon.classList.add("fa-music");
+    }
+  }
+</script>
+
+</body>
+</html>

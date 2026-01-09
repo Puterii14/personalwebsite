@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact | My Personal Website</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+<nav class="top-nav">
+    <div class="logo">My Personal Website</div>
+    <ul>
+        <li><a href="index1.html">Home</a></li>
+        <li><a href="biodata1.html">Biodata</a></li>
+        <li><a href="experience1.html">Experience</a></li>
+        <li><a href="education1.html">Education</a></li>
+        <li><a href="family1.html">Family</a></li>
+        <li><a href="gallery1.html">Gallery</a></li>
+        <li><a href="contact1.html">Contact</a></li>
+    </ul>
+</nav>
+
+
+
+<section>
+<div class="contact-section">
+  <h2>Contact Me</h2>
+  <hr size="4" color="#4b3b6e" width="80%">
+  <br>
+  <ul>
+    <li>
+      <a class="contact-button" href="https://mail.google.com/mail/?view=cm&to=puterinurulhuda1403@gmail.com"><img src="images/Gmail.png" width="20px"></a>
+      <strong>Email:</strong>puterinurulhuda1403@gmail.com 
+    </li>
+    <li>
+      <a class="contact-button" href="tel:+6013-2455943"> <img src="images/phone.png" width="20px"></a>
+      <strong>Phone:</strong>013-2455943 
+    </li>
+    <li>
+      <a class="contact-button" href="https://www.tiktok.com/@put.eri_?_r=1&_t=ZS-92vCAKUFifE" ><img src="images/tiktok.webp" width="20px"></a>
+      <strong>TikTok:</strong>put.eri
+    </li>
+    <li>
+      <a class="contact-button" href="https://www.instagram.com/_nurulz_hudaz?igsh=djlvc3IzYmliNTF6" ><img src="images/instagram.webp" width="20px"></a>
+      <strong>Instagram:</strong>_nurulz_hudaz 
+     </li>
+  </ul>
+</div>
+
+</section>
+
+<div class="back-to-top">
+<a href="#top">Back to Top</a>
+</div>
+
+<!-- Butang muzik bulat -->
+<a class="music-button" onclick="toggleMusic()">
+  <i id="musicIcon" class="fas fa-music"></i>
+</a>
+
+<audio id="myAudio" loop>
+  <source src="audio/어른 아이   SEVENTEEN.mp3" type="audio/mpeg">
+</audio>
+
+
+
+<footer>
+    <p>&copy;  2026 Puteri | Personal Website</p>
+</footer>
+
+<script>
+  function toggleMusic() {
+    const audio = document.getElementById("myAudio");
+    const icon = document.getElementById("musicIcon");
+
+    if (audio.paused) {
+      audio.play();
+      icon.classList.remove("fa-music");
+      icon.classList.add("fa-pause");
+    } else {
+      audio.pause();
+      icon.classList.remove("fa-pause");
+      icon.classList.add("fa-music");
+    }
+  }
+</script>
+
+</body>
+</html>

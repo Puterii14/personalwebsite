@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Biodata | My Personal Website</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+<nav class="top-nav">
+    <div class="logo">My Personal Website</div>
+    <ul>
+        <li><a href="index1.html">Home</a></li>
+        <li><a href="biodata1.html">Biodata</a></li>
+        <li><a href="experience1.html">Experience</a></li>
+        <li><a href="education1.html">Education</a></li>
+        <li><a href="family1.html">Family</a></li>
+        <li><a href="gallery1.html">Gallery</a></li>
+        <li><a href="contact1.html">Contact</a></li>
+
+    </ul>
+</nav>
+
+<section class="content-box">
+    <h2>BIODATA</h2>
+    <div class="box">
+<ul>
+    <li><p><strong>Name:</strong> Puteri Nurulhuda Binti Mohd Ismail</p></li>
+    <li><p><strong>Age:</strong> 20 years old</p></li>
+    <li><p><strong>Date of Birth:</strong> 14 March 2005</p></li>
+    <li><p><strong>Address:</strong> No. 836, Jalan Kedidi 1, Taman Paroi Jaya, 70400 Seremban, Negeri Sembilan</p></li>
+    <li><p><strong>Study:</strong> I am currently in my final year of Diploma in Information Management</p></li>
+    <li><p><strong>Hobby:</strong> Listening to music</p></li>
+    <li><p><strong>Goal:</strong> Get a good result and graduate excellently</p></li>
+</ul>
+</div>
+</section>
+
+
+<div class="back-to-top">
+<a href="#top">Back to Top</a>
+</div>
+
+<!-- Butang muzik bulat -->
+<a class="music-button" onclick="toggleMusic()">
+  <i id="musicIcon" class="fas fa-music"></i>
+</a>
+
+<audio id="myAudio" loop>
+  <source src="audio/어른 아이   SEVENTEEN.mp3" type="audio/mpeg">
+</audio>
+
+
+
+<footer>
+    <p>&copy;  2026 Puteri | Personal Website</p>
+</footer>
+
+<script>
+  function toggleMusic() {
+    const audio = document.getElementById("myAudio");
+    const icon = document.getElementById("musicIcon");
+
+    if (audio.paused) {
+      audio.play();
+      icon.classList.remove("fa-music");
+      icon.classList.add("fa-pause");
+    } else {
+      audio.pause();
+      icon.classList.remove("fa-pause");
+      icon.classList.add("fa-music");
+    }
+  }
+</script>
+
+</body>
+</html>
